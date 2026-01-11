@@ -25,6 +25,7 @@ class User extends Authenticatable
         'no_ktp',
         'no_hp',
         'no_rm',
+        'password',
     ];
 
     public function getAuthIdentifierName()

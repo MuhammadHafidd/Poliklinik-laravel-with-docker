@@ -1,0 +1,15 @@
+[90m= [39m[34;4mIlluminate\Database\Eloquent\Collection[39;24m {#5200
+    [34mall[39m: [
+      [34;4mApp\Models\User[39;24m {#5202
+        [34mid[39m: [35m1[39m,
+        [34mname[39m: "[32mbot[39m",
+        [34mcreated_at[39m: "[32m2025-12-23 11:41:44[39m",
+        [34mupdated_at[39m: "[32m2025-12-23 11:41:44[39m",
+        [34malamat[39m: "[32mmanyaran[39m",
+        [34mno_ktp[39m: [35m121212[39m,
+        [34mno_hp[39m: "[32m999999[39m",
+        [34mno_rm[39m: "[32m202512-001[39m",
+      },
+    ],
+  }
+
